@@ -1,0 +1,30 @@
+# Environment & secret files
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Database credentials & dumps (keep working files on disk)
+components/connect.php
+*.sql
+!database/schema.sql
+*.sql.gz
+*.sqlite
+
+# Logs, backups & temporary files
+*.log
+*.bak
+*.tmp
+*.swp
+*.zip
+test.txt
+images/test.txt
+
+# Nested duplicate / hosting placeholder / local backup folders
+projectdone/
+images_old/
+index2.html
+files for your website should be uploaded here!
