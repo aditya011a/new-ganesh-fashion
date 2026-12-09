@@ -1,7 +1,6 @@
 # New Ganesh Fashion
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://newganesh.site.je)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/aditya011a/new-ganesh-fashion)
 
 
